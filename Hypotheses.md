@@ -7,15 +7,15 @@
 
 ---
 
-**We believe that: **fixing current ambiguity that bocoup has in terms of UX <br>
+**We believe that:** fixing current ambiguity that bocoup has in terms of UX <br>
 **Will** make staffing, selling, and project management better for projects with design <br>
 **We will know we are right when:** we have more success with less miserable postmortem comments.
 
 ---
 
 **We believe that:**making design an institutional thing at Bocoup <br>
-**Will: ** make our software better.
-**We will know we are right when: **
+**Will:** make our software better.
+**We will know we are right when:**
 - we have repeat business ALL THE TIME,
 - we all feel proud of our projects 
 - People will come to design critiques
@@ -32,6 +32,6 @@
 
 ---
 
-**We believe that: **being open about design <br>
-**Will: **further the understanding that Bocoupers have about design<br>
-**We will know we are right when: **Bocoupers start implementing open design processes and principles in their work
+**We believe that:** being open about design <br>
+**Will:** further the understanding that Bocoupers have about design<br>
+**We will know we are right when:** Bocoupers start implementing open design processes and principles in their work
