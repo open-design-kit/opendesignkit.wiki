@@ -24,8 +24,7 @@
 
 **How To:** Make a Persona  
 
-Supplies:
---------------
+_Supplies:_
 - Paper Template
 - Notes from interviews
 - Paper (sticky notes ok)
@@ -33,8 +32,7 @@ Supplies:
 - Slack channel
 
 
-Set Up:
----------------
+_Set Up:_
 
 *If you are in the same room as design collaborators:*
 
@@ -44,8 +42,7 @@ Set Up:
 
 -   Invite participants to join a Slack channel or some kind of text chat 
 
-Activity
----------
+_Activity_
 1. **Overview:** A persona is a character who is respresentative of the needs, thoughts and goals of the target user.  Think of a persona as your typical or ideal user - who do you see using your app? It helps prevent you from generalizing all users into one bucket - thinking that everyone has the same needs and goals. It also prevents you from falling into the pattern of thinking that you are going to experience the application the same way that other users will.  Each person comes from a different background. Personas are designed to help you to empathize with individuals who might use the app, so think of them more as a bio that you might see on a dating website than a job description. 
 
 2. **Goal:** Using your interview notes, create 1 - 2 personas to represent your core users. Each should have a slightly different story and use case. 
