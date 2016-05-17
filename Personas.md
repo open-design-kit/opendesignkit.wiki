@@ -23,10 +23,46 @@
 --
 
 **How To:** Make a Persona  
-- **Step 1:** Evaluate: Interview potential sandwich eaters. 
-- **Step 2:** Design: Create a list of their goals. 
-- **Step 3:**  Execute: Make a persona as a cheat sheet for chefs who might be making sandwiches for a similar kind of sandwich eater - here’s a template to help you develop out your persona.
-- **Step 4:** Share: Get feedback on your persona. A great way to frame feedback requests is to ask people what they ‘like’ about the persona, and what they ‘wish’ could be done differently or included. One way to test if your persona is actually working might be to have someone try to create a sandwich for your persona. What would they come up with? Remember to tweet @bocoup #opendesignkit
+
+Supplies:
+--------------
+- Paper Template
+- Notes from interviews
+- Paper (sticky notes ok)
+- Markers or Pen
+- Slack channel
+
+
+Set Up:
+---------------
+
+*If you are in the same room as design collaborators:*
+
+-   Dedicate a room for the activity
+
+*If you are remote:*
+
+-   Invite participants to join a Slack channel or some kind of text chat 
+
+Activity
+---------
+1. **Overview:** A persona is a character who is respresentative of the needs, thoughts and goals of the target user.  Think of a persona as your typical or ideal user - who do you see using your app? It helps prevent you from generalizing all users into one bucket - thinking that everyone has the same needs and goals. It also prevents you from falling into the pattern of thinking that you are going to experience the application the same way that other users will.  Each person comes from a different background. Personas are designed to help you to empathize with individuals who might use the app, so think of them more as a bio that you might see on a dating website than a job description. 
+
+2. **Goal:** Using your interview notes, create 1 - 2 personas to represent your core users. Each should have a slightly different story and use case. 
+
+3. **Vital Stats:** Start by writing down a description for each persona. Include:
+  - Age, gender
+  - Marital stattus
+  - Occupation
+  - Hobbies
+  - Technology familiarity 
+  - Devices used  
+
+4. **Scenario:** Craft a scenario in which that person would like to use your app,tool,service,product {insert your deliverable}. What would that user's motivations, goals and needs be? 
+
+5. **Add some personality**: Finesse the persona by including an image, name and quote that expresses the needs and goals of the user. *Tip:* Try using Creative Commons licensed images that you can find through Flickr. We highly recommend [these images](https://www.flickr.com/photos/wocintechchat/)
+
+6. Remember to tweet @bocoup #opendesignkit
 
 ---
 
