@@ -29,6 +29,8 @@ _Supplies:_
 - Notes from interviews
 - Paper (sticky notes ok)
 - Markers or Pen
+- Markdown [template](https://github.com/bocoup/workshop-training-design/blob/master/handouts/persona-template.md)
+- Persona graphic [template](https://github.com/bocoup/workshop-training-design/blob/master/handouts/persona-worksheet.png)
 - Slack channel
 
 
@@ -48,7 +50,7 @@ _Activity_ <br>
 
 2. **Goal:** Using your interview notes, create 1 - 2 personas to represent your core users. Each should have a slightly different story and use case. 
 
-3. **Vital Stats:** Start by writing down a description for each persona. While [this template](https://github.com/bocoup/workshop-training-design/blob/master/handouts/persona-worksheet.png) might be a useful tool to help you, a persona should generally include:
+3. **Vital Stats:** Start by writing down a description for each persona. While [this template](https://github.com/bocoup/workshop-training-design/blob/master/handouts/persona-worksheet.png) or [this markdown one](https://github.com/bocoup/workshop-training-design/blob/master/handouts/persona-template.md)might be a useful tool to help you, a persona should generally include:
   - Age, gender
   - Marital status
   - Occupation
