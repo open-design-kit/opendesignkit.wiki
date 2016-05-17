@@ -31,17 +31,16 @@
 ---
 
 **Examples:**
-* The Coral Project
-* Firefox User Types in North America
-* IDEO Voting Challenge Personas
-* Wordpress.org Users
+* [The Lyra Project - by Bocoup](https://github.com/vega/lyra/search?q=persona&type=Issues&utf8=%E2%9C%93)
+* [The Coral Project](https://coralproject.net/meet-our-users/)
+* [Firefox User Types in North America](https://blog.mozilla.org/ux/2013/08/firefox-user-types-in-north-america/)
+* [IDEO Voting Challenge Personas](https://challenges.openideo.com/blog/personas-for-concepts)
+* [Wordpress.org Users](https://make.wordpress.org/docs/2014/04/21/admin-help-user-personas/)
 
 ---
 
 **Learn More:**
-* Using Research Tools in Your Design Practice by Bocoup
-* Design Methods by 18F 
-* Perfecting Your Personas by Kim Goodwin
-* Inside Goal Directed Design by Cooper
-* Design of Everyday Things by Don Norman
-
+* [Using Research Tools in Your Design Practice by Bocoup](https://bocoup.com/weblog/using-research-tools-in-your-design-practice-negotiating-to-actually-use-them)
+* [Design Method: Personas by 18F](https://methods.18f.gov/personas/) 
+* [Perfecting Your Personas by Kim Goodwin](https://articles.uie.com/perfecting_personas/)
+* [Inside Goal Directed Design by Cooper](http://www.cooper.com/journal/2014/04/inside-goal-directed-design-a-two-part-conversation-with-alan-cooper)
