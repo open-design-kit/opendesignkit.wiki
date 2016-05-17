@@ -30,7 +30,7 @@
 
 ---
 
-**Examples: **
+**Examples:**
 * The Coral Project
 * Firefox User Types in North America
 * IDEO Voting Challenge Personas
@@ -38,7 +38,7 @@
 
 ---
 
-**Learn More: **
+**Learn More:**
 * Using Research Tools in Your Design Practice by Bocoup
 * Design Methods by 18F 
 * Perfecting Your Personas by Kim Goodwin
