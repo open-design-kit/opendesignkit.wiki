@@ -2,7 +2,7 @@
 
 --
 
-**Description:** User types based on habits and goals of real people, acquired through interviews and conversations.
+**Description:** _Personas_ are user types based on habits and goals of real people, acquired through interviews and conversations.
 
 --
 
@@ -22,7 +22,7 @@
 
 --
 
-**D.I.Y. Activity:** Sketch a Persona for a Sandwich Eater 
+**How To:** Make a Persona  
 - **Step 1:** Evaluate: Interview potential sandwich eaters. 
 - **Step 2:** Design: Create a list of their goals. 
 - **Step 3:**  Execute: Make a persona as a cheat sheet for chefs who might be making sandwiches for a similar kind of sandwich eater - here’s a template to help you develop out your persona.
