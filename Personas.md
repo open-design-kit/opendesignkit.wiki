@@ -2,7 +2,7 @@
 
 --
 
-**Description:** User archetypes based on conversations, habits and goals of real people.
+**Description:** User archetypes or types based on habits and goals of real people, acquired through interviews and conversations.
 
 --
 
