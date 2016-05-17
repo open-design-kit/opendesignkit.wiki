@@ -48,9 +48,9 @@ _Activity_ <br>
 
 2. **Goal:** Using your interview notes, create 1 - 2 personas to represent your core users. Each should have a slightly different story and use case. 
 
-3. **Vital Stats:** Start by writing down a description for each persona. Include:
+3. **Vital Stats:** Start by writing down a description for each persona. While [this template](https://github.com/bocoup/workshop-training-design/blob/master/handouts/persona-worksheet.png) might be a useful tool to help you, a persona should generally include:
   - Age, gender
-  - Marital stattus
+  - Marital status
   - Occupation
   - Hobbies
   - Technology familiarity 
