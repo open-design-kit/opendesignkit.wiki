@@ -5,10 +5,13 @@
 **Description:** User archetypes based on conversations, habits and goals of real people.
 
 --
+
 **Why use it:** People relate to stories and other people. Personas give us a real human to connect with, someone who has goals for using the product.
+
 --
 
 **Who’s involved:** Designers and stakeholders. These should be done collaboratively. The bonus of collaborating and working openly is that there is a shared understanding and valuable conversations that arrive through the process of co-authoring the personas.
+
 --
 
 **When to use it:**  These are archetypes based on interviews. Ideally they are used after interviews and before journey mapping, That said, they are useful tools to refer to at any given point in your creation process.
@@ -16,6 +19,8 @@
 --
 
 **Time commitment:**  ~ 2 hours per persona
+
+--
 
 **D.I.Y. Activity:** Sketch a Persona for a Sandwich Eater 
 - **Step 1:** Evaluate: Interview potential sandwich eaters. 
@@ -30,6 +35,7 @@
 * Firefox User Types in North America
 * IDEO Voting Challenge Personas
 * Wordpress.org Users
+
 ---
 
 **Learn More: **
