@@ -62,7 +62,9 @@ _Activity_ <br>
 
 5. **Add some personality**: Finesse the persona by including an image, name and quote that expresses the needs and goals of the user. *Tip:* Try using Creative Commons licensed images that you can find through Flickr. We highly recommend [these images](https://www.flickr.com/photos/wocintechchat/)
 
-6. **Ask for feedback** Get feedback on your persona. A great way to frame feedback requests is to ask people what they ‘like’ about the persona, and what they ‘wish’ could be done differently or included. One way to test if your persona is actually working might be to have someone try to describe the app or experience for your persona. What would they come up with? You might put your persona to use by making a Journey Map and realize that it's  not quite right. It's totally understandable - and to some degree expected - that you will have to iterate  on your personas quite a bit. Your iteration, feedback and testing will help you to validate any assumptions that you made with your personas. Remember to tweet @bocoup #opendesignkit
+6. **Ask for feedback** Get feedback on your persona. A great way to frame feedback requests is to ask people what they ‘like’ about the persona, and what they ‘wish’ could be done differently or included. One way to test if your persona is actually working might be to have someone try to describe the app or experience for your persona. What would they come up with? 
+
+You might put your persona to use by making a Journey Map and realize that it's  not quite right. It's totally understandable - and to some degree expected - that you will have to iterate  on your personas quite a bit. Your iteration, feedback and testing will help you to validate any assumptions that you made with your personas. Remember to tweet @bocoup #opendesignkit
 
 
 ---
