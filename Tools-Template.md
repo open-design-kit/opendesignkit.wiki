@@ -2,7 +2,7 @@ Here's the template to copy + paste into a new page when adding a tool to our li
 
 * Tool: 
 * Description:
-* Why use it:
+* Why use or do it:
 * Who’s involved:
 * When to use it: 
 * Time commitment:
