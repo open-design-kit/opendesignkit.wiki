@@ -3,3 +3,5 @@ We are building a lot of different methods, hopefully they are helpful as you th
 
 * [Method Guide Template](https://github.com/bocoup/opendesignkit/wiki/Tools-Template)
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
+* Style Tiles
+* Interface Inventory
