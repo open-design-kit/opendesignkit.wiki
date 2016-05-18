@@ -14,7 +14,7 @@
 
 --
 
-**When to use it:**  These are archetypes based on interviews. Ideally they are used after interviews and before journey mapping, That said, they are useful tools to refer to at any given point in your creation process.
+**When to use it:**  These are archetypes based on interviews. Ideally they are used after interviews and before journey mapping. That said, they are useful tools to refer to at any given point in your creation process.
 
 --
 
