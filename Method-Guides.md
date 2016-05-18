@@ -7,3 +7,18 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * Interface Inventory
 * Principles & Patterns Workshop
 * Style Guide
+* Interviews
+* Personas
+* Journey Maps
+* Wireframes
+* Moodboards
+* Visual Language Studies
+* UX Strategy Workshop
+* Content Strategy Workshop
+* Visual Language Workshop
+* Project Brief
+* Hypotheses
+* Mockups
+* Usability Testing
+* A/B Testing
+* Multivariate Testing
