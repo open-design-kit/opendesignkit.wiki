@@ -1,4 +1,4 @@
-Here's the template to copy + paste into a new page when adding a tool to our library. 
+Here's the template to copy + paste into a new page when adding a method guide to our library. 
 
 * Tool: 
 * Description:
