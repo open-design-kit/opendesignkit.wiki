@@ -1,4 +1,5 @@
-Let's use this page to host all the method guides. When you make a new method guide, please link to it from here.
+We are building a lot of different methods, hopefully they are helpful as you think about design and a process for design in your projects. These methods can be used as you see fit, you don’t need to use them all. Dip in and out and use what you need.
+
 
 * [Method Guide Template](https://github.com/bocoup/opendesignkit/wiki/Tools-Template)
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
