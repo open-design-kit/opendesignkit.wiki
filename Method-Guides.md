@@ -5,3 +5,5 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
 * Style Tiles
 * Interface Inventory
+* Principles & Patterns Workshop
+* Style Guide
