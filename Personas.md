@@ -6,7 +6,7 @@
 
 --
 
-**Why use it:** People relate to stories and other people. Personas give us a real human to connect with, someone who has goals for using the product.
+**Why use or do it:** People relate to stories and other people. Personas give us a real human to connect with, someone who has goals for using the product.
 
 --
 
