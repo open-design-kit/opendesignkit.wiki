@@ -17,5 +17,5 @@ Who’s involved: Designers, front end developers, project managers, engineers, 
 **Examples and more information:**
 
 - [Brad Frost’s Interface Inventory](http://bradfrost.com/blog/post/interface-inventory/)
-- [_From Pages to Patterns_ on A List Apart](http://alistapart.com/article/from-pages-to-patterns-an-exercise-for-everyone)
+- [_From Pages to Patterns_ on _A List Apart_](http://alistapart.com/article/from-pages-to-patterns-an-exercise-for-everyone)
 - [_Language of Modular Design_ on _A List Apart_](http://alistapart.com/article/language-of-modular-design)
