@@ -4,7 +4,7 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * [Method Guide Template](https://github.com/bocoup/opendesignkit/wiki/Tools-Template)
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
 * Style Tiles
-* Interface Inventory
+* [Interface Inventory](https://github.com/bocoup/opendesignkit/wiki/Interface-Inventory)
 * Principles & Patterns Workshop
 * Style Guide
 * Interviews
