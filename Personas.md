@@ -59,7 +59,7 @@ _Activity_ <br>
   - Technology familiarity 
   - Devices used  
 
-4. **Scenario:** Craft a scenario in which that person would like to use your app,tool,service,product {insert your deliverable}. What would that user's motivations, goals and needs be? 
+4. **Scenario:** Craft a scenario in which that person would like to use your app,tool,service,product {insert your deliverable}. What would that user's motivations, goals and needs be? What are their pain points and challenges?
 
 5. **Add some personality**: Finesse the persona by including an image, name and quote that expresses the needs and goals of the user. *Tip:* Try using Creative Commons licensed images that you can find through Flickr. We highly recommend [these images](https://www.flickr.com/photos/wocintechchat/)
 
@@ -83,3 +83,4 @@ You might put your persona to use by making a Journey Map and realize that it's 
 * [Design Method: Personas by 18F](https://methods.18f.gov/personas/) 
 * [Perfecting Your Personas by Kim Goodwin](https://articles.uie.com/perfecting_personas/)
 * [Inside Goal Directed Design by Cooper](http://www.cooper.com/journal/2014/04/inside-goal-directed-design-a-two-part-conversation-with-alan-cooper)
+* [Negative Personas](https://www.youandco.com.au/blog/why-do-i-need-negative-personas)
