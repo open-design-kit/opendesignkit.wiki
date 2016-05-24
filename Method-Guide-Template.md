@@ -1,6 +1,6 @@
 Here's the template to copy + paste into a new page when adding a method guide to our library. 
 
-* Tool: 
+* Method: 
 * Description:
 * Why use or do it:
 * Who’s involved:
