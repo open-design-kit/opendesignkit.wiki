@@ -10,7 +10,8 @@ Here's the template to copy + paste into a new page when adding a method guide t
 ---
 **When to use it:**
 ---
-**How To:[insert name of activity]**
+
+**How To: [name of activity]**
 
 * **Step 1:**
 * **Step 2:**
