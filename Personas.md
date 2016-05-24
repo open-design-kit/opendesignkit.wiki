@@ -1,4 +1,4 @@
-**Tool:**  Personas
+**Method:**  Personas
 
 --
 
