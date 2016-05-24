@@ -5,7 +5,6 @@ Here's the template to copy + paste into a new page when adding a method guide t
 * Why use or do it:
 * Who’s involved:
 * When to use it: 
-* Time commitment:
 * D.I.Y. Activity Name:
 * Step 1:  
 * Step 2:  
