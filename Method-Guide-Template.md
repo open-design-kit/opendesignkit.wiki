@@ -17,7 +17,8 @@ Here's the template to copy + paste into a new page when adding a method guide t
 * **Step 3:**
 
 ---
-**Examples: **
+**Examples:**
+
 ---
 **Learn More:**
 
