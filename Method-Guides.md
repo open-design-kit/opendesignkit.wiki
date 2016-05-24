@@ -22,3 +22,6 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * Usability Testing
 * A/B Testing
 * Multivariate Testing
+* Site maps
+* Information Architecture
+* Licensing
