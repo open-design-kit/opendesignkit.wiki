@@ -17,13 +17,13 @@ These were built for the Open Design kit so that we could focus on our target us
 
 > "Let's create applications that we are proud of, that are useful and  easy to use. "
 
-### Background:
-**Age:** 29
-**Location:** MA
-**Marital Status:** Dating
-**Kids:** No
-**Occupation:** UX Designer
-**Education:** BA in History
+### Background:    
+**Age:** 29    
+**Location:** MA    
+**Marital Status:** Dating    
+**Kids:** No    
+**Occupation:** UX Designer    
+**Education:** BA in History    
 
 ### Characteristics
 - reflective
@@ -89,12 +89,12 @@ Cole is used to running collaborative meetings with his team makes using post it
 > "My client doesn't know what they want and I need tools to work with them to figure it out!"
 
 ### Background:
-**Age:** 31
-**Location:** MA
-**Marital Status:** Married
-**Kids:** No
-**Occupation:** Open Web Engineer
-**Education:** BA in Animal Husbandry
+**Age:** 31    
+**Location:** MA    
+**Marital Status:** Married    
+**Kids:** No    
+**Occupation:** Open Web Engineer    
+**Education:** BA in Animal Husbandry    
 
 ### Characteristics
 - introspective
@@ -161,12 +161,12 @@ Since UX is new to Esse, she needs to know what value each exercise provides, so
 > "I want us to finish on time and on budget, but also do our best work!”
 
 ### Background:
-**Age:** 36
-**Location:** WA
-**Marital Status:** Married
-**Kids:** One
-**Occupation:** Project Manager
-**Education:** MBA
+**Age:** 36    
+**Location:** WA    
+**Marital Status:** Married    
+**Kids:** One    
+**Occupation:** Project Manager    
+**Education:** MBA    
 
 ### Characteristics
 - task driven
@@ -228,12 +228,12 @@ She facilitates discussion with the client, hounds them for feedback and keeps e
 > "What makes open design different from the design I’ve done?”
 
 ### Background:
-**Age:** 28
-**Location:** NY
-**Marital Status:** Single
-**Kids:** None
-**Occupation:**
-**Education:** BA in English
+**Age:** 28    
+**Location:** NY    
+**Marital Status:** Single    
+**Kids:** None    
+**Occupation:**    
+**Education:** BA in English    
 
 ### Characteristics
 - experienced
