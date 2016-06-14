@@ -13,7 +13,7 @@
 
 ---
 
-**We believe that:**making design an institutional thing at Bocoup <br>
+**We believe that:** making design an institutional thing at Bocoup <br>
 **will:** make our software better.
 **We will know we are right when:**
 - we have repeat business ALL THE TIME,
