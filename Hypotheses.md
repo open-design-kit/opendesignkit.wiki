@@ -1,9 +1,9 @@
-**We believe that:** clarity into our bocoup design process, principles and methods <br>
-**will** provide people with a better understanding of the “business” of design at Bocoup, be empowered with information about process and tools when speaking with their colleagues and clients and have to expend less effort to get answers to questions about what design means for Bocoup.<br>
+**We believe that:** clarity into our Bocoup design process, principles, and methods <br>
+**will** provide people with a better understanding of the “business” of design at Bocoup, be empowered with information about process and tools when speaking with their colleagues and clients, and have to expend less effort to get answers to questions about what design means for Bocoup.<br>
 **We will know we are right when:**
-* we hear from staff that they are confident in Design process and principles
+* we hear from staff that they are confident in design processes and principles
 * people share ODK links on social media
-* clients + candidates talk about how the odk helps them understand Bocoup’s approach to design
+* clients + candidates talk about how the ODK helps them understand Bocoup’s approach to design
 
 ---
 
