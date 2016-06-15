@@ -1,8 +1,8 @@
-Here's the template to copy + paste into a new page when adding a method guide to our library. 
+Here's the template to copy + paste into a new page when adding an activity guide to our library. 
 
 ---
 
-**Method:**
+**Activity:**
 
 ---
 
