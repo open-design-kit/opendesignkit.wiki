@@ -3,22 +3,7 @@
 **We will know we are right when:**
 * we hear from staff that they are confident in design processes and principles
 * people share ODK links on social media
-* clients + candidates talk about how the ODK helps them understand Bocoup’s approach to design
-
----
-
-**We believe that:** fixing current ambiguity that bocoup has in terms of UX <br>
-**will** make staffing, selling, and project management better for projects with design <br>
-**We will know we are right when:** we have more success with less miserable postmortem comments.
-
----
-
-**We believe that:** making design an institutional thing at Bocoup <br>
-**will:** make our software better.
-**We will know we are right when:**
-- we have repeat business ALL THE TIME,
-- we all feel proud of our projects 
-- People will come to design critiques
+* clients + candidates talk about how the ODK helps them to understand Bocoup’s approach to design
 
 ---
 
