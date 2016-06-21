@@ -16,4 +16,6 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * [User Interviews](https://github.com/bocoup/opendesignkit/issues/45) 
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
 * [Design Values Mapping](https://github.com/bocoup/opendesignkit/issues/43)
+* [Postmortem](https://github.com/bocoup/opendesignkit/issues/60)
+* [Kickoff](https://github.com/bocoup/opendesignkit/issues/59)
 
