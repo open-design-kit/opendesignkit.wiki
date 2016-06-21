@@ -4,7 +4,7 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * [Method Template](https://github.com/bocoup/opendesignkit/wiki/Method-Guide-Template)
 
 ---
-* Usability Testing
+* [Usability Testing](https://github.com/bocoup/opendesignkit/issues/55)
 * Requirements Gathering
 * Visual Language Study
 * Design Brief
