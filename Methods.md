@@ -5,8 +5,8 @@ We are building a lot of different methods, hopefully they are helpful as you th
 
 ---
 * [Usability Testing](https://github.com/bocoup/opendesignkit/issues/55)
-* Requirements Gathering
-* Visual Language Study
+* [Requirements Gathering](https://github.com/bocoup/opendesignkit/issues/54)
+* [Visual Language Study]https://github.com/bocoup/opendesignkit/issues/52)
 * Design Brief
 * [Interface Inventory](https://github.com/bocoup/opendesignkit/wiki/Interface-Inventory)
 * Card Sorting
