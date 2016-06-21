@@ -13,7 +13,7 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * [Feedback](https://github.com/bocoup/opendesignkit/issues/48)
 * [Wireframe](https://github.com/bocoup/opendesignkit/issues/47)
 * [Journey Mapping](https://github.com/bocoup/opendesignkit/issues/46)
-* [User Interviews](https://github.com/bocoup/opendesignkit/issues/45) 
+* [User Interviews](https://github.com/bocoup/opendesignkit/wiki/Interviews) 
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
 * [Design Values Mapping](https://github.com/bocoup/opendesignkit/issues/43)
 * [Postmortem](https://github.com/bocoup/opendesignkit/issues/60)
