@@ -7,13 +7,13 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * [Usability Testing](https://github.com/bocoup/opendesignkit/issues/55)
 * [Requirements Gathering](https://github.com/bocoup/opendesignkit/issues/54)
 * [Visual Language Study](https://github.com/bocoup/opendesignkit/issues/52)
-* Design Brief
+* [Design Brief](https://github.com/bocoup/opendesignkit/issues/51)
 * [Interface Inventory](https://github.com/bocoup/opendesignkit/wiki/Interface-Inventory)
-* Card Sorting
-* Feedback
-* Wireframe
-* Journey Mapping
-* User Interviews 
+* [Card Sorting](https://github.com/bocoup/opendesignkit/issues/49)
+* [Feedback](https://github.com/bocoup/opendesignkit/issues/48)
+* [Wireframe](https://github.com/bocoup/opendesignkit/issues/47)
+* [Journey Mapping](https://github.com/bocoup/opendesignkit/issues/46)
+* [User Interviews](https://github.com/bocoup/opendesignkit/issues/45) 
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
-* Design Values Mapping
+* [Design Values Mapping](https://github.com/bocoup/opendesignkit/issues/43)
 
