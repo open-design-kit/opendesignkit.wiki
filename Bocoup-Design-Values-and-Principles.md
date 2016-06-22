@@ -6,8 +6,8 @@ The Bocoup design team created these values and principles for our own use. Open
 --- 
 
 ## Value: Educates
-Every experience that we design is something that somewhere someone can learn from. <br>
-_Principles:_
+Every experience that we design is something that somewhere someone can learn from. 
+#### _Principles:_
 * Every project is a learning opportunity
 * Consider solutions that will empower stakeholders to become makers
 * No jargon 
