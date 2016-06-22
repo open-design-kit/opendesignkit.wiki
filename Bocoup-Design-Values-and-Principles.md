@@ -15,13 +15,13 @@ Every experience that we design is something that somewhere someone can learn fr
 
 ## Value: Global and Local
 The tools and sites that we make are authored and consumed by individuals from all over the world.  We embrace this diversity as it fosters innovation, creativity and authenticity.<br>
-_Principles_
+#### _Principles_
 * Document our tools and processes to support communication
 * Create materials for the unknown user - watch voice, tone and jargon
 
 ## Value: Improves our craft
 We care about how we make the products that we put out into the world. As lifelong learners, Bocoup Team Members are passionate about perfecting, defining and refining our process and craft. <br>
-_Principles:_
+#### _Principles:_
 * Provide practical solutions whenever possible
 * Quality and care goes into every project
 * Work with our clients to manage expectations
@@ -30,7 +30,7 @@ _Principles:_
 
 ## Value: Supports
 We champion users so that they can engage in safe, private and welcoming interactive environments.<br>
-_Principles:_
+#### _Principles:_
 * Empower users with choice 
 * Study user habits in order to support them
 * Provide actionable solutions and feedback
@@ -38,6 +38,6 @@ _Principles:_
 
 ## Value: Accessible
 Design is meant to make concepts palatable to everyone - regardless of their abilities or background.<br>
-_Principles:_
+#### _Principles:_
 * Usability testing guides design decisions
 * User control and choice
