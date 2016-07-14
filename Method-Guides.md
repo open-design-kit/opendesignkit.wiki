@@ -6,6 +6,7 @@ We are building a lot of different methods, hopefully they are helpful as you th
 ---
 
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
+* [Human Spectrogram]( https://github.com/bocoup/opendesignkit/blob/master/wiki/human-spectrogram.md)
 * Style Tiles
 * [Interface Inventory](https://github.com/bocoup/opendesignkit/wiki/Interface-Inventory)
 * Principles & Patterns Workshop
