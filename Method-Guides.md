@@ -18,7 +18,7 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * Visual Language Studies
 * UX Strategy Workshop
 * Content Strategy Workshop
-* Visual Language Workshop
+* Visual Design Workshop
 * Project Brief
 * Hypotheses
 * Mockups
