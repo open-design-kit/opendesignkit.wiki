@@ -31,7 +31,7 @@ Use this at the beginning of a project when you need a "north star" to guide eve
 
 **How To: Design Values**
 
-* **Step 1:** Choose online products that everyone can use remotely. Boardthing.com is a great product that people can use synchronously for completeling workshop steps (adding items to an infinite canvas, moving items around, voting on them).
+* **Step 1:** Choose online products that everyone can use remotely. [Boardthing.com](www.boardthing.com) is a great product that people can use synchronously for completeling workshop steps (adding items to an infinite canvas, moving items around, voting on them).
 
 * **Step 2:** Before the workshop date, stage your Boardthing with items like an Agenda and Prompts. A product like Boardthing offers the ability to collapse lists, which I prefer to do, because as a facilitator, I like to keep the focus of participants on one thing at a time.
 
@@ -57,7 +57,10 @@ Use this at the beginning of a project when you need a "north star" to guide eve
 
 **Examples:**
 
-Need to add screenshots!
+![design values words with Board Thing](https://github.com/bocoup/opendesignkit/blob/master/wiki/images/dv1.png)
+![design values words and dot voting with Board Thing](https://github.com/bocoup/opendesignkit/blob/master/wiki/images/dv2.png)
+![design values words and clustering with Board Thing](https://github.com/bocoup/opendesignkit/blob/master/wiki/images/dv3.png)
+![design values words refined with Board Thing](https://github.com/bocoup/opendesignkit/blob/master/wiki/images/dv4.png)
 
 ---
 
