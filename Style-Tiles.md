@@ -38,7 +38,7 @@ Use the tile as a reference to develop out high fidelity mockups and your style 
 ---
 
 **Examples:**  
-* [CSS Conf](tk)
+* [CSS Conf](https://github.com/bocoup/opendesignkit/tree/master/wiki/images/style-tiles)
 * [Open Style Tiles - Abby Larner](https://github.com/abbylarner/open-tiles)
 
 ---
