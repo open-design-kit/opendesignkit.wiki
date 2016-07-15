@@ -6,8 +6,6 @@ We are building a lot of different methods, hopefully they are helpful as you th
 ---
 
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
-* [Human Spectrogram]( https://github.com/bocoup/opendesignkit/blob/master/wiki/human-spectrogram.md)
-* [Design Values Workshop](https://github.com/bocoup/opendesignkit/blob/master/wiki/design-values.md)
 * Style Tiles
 * [Interface Inventory](https://github.com/bocoup/opendesignkit/wiki/Interface-Inventory)
 * Principles & Patterns Workshop
@@ -20,7 +18,7 @@ We are building a lot of different methods, hopefully they are helpful as you th
 * Visual Language Studies
 * UX Strategy Workshop
 * Content Strategy Workshop
-* Visual Design Workshop
+* Visual Language Workshop
 * Project Brief
 * Hypotheses
 * Mockups
