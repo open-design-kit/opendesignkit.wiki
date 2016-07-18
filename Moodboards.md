@@ -2,7 +2,7 @@
 
 ---
 
-**Description:** A collection of images based on adjectives associated with the brand's project that serve as inspiration for visual studies. 
+**Description:** A collection of images based on adjectives associated with the brand's project that serve as inspiration for visual studies.
 
 ---
 
@@ -36,5 +36,3 @@ Save and/or share your collection with the stakeholders and pay attention to the
 
 ---
 **Learn More:**
-
-
