@@ -18,7 +18,7 @@
 
 ---
 
-**How To: [name of activity]**
+**How To: Moodboards**
 
 * **Step 1:**  
 Using the words gathered from the [Experience Attributes](https://github.com/bocoup/opendesignkit/wiki/experience-attributes) and [Clustering activities](https://github.com/bocoup/opendesignkit/wiki/sticky-clustering), start searching for images.
