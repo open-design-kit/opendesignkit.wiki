@@ -19,7 +19,7 @@ Note: we're still working on filling all of these out, so some of the methods do
 * [Journey Maps](https://github.com/bocoup/opendesignkit/wiki/Journey-Maps)
 * Licensing
 * Mockups
-* Moodboards
+* [Moodboards](https://github.com/bocoup/opendesignkit/wiki/Moodboards)
 * Multivariate Testing
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
 * Principles & Patterns Workshop
