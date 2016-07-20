@@ -33,9 +33,4 @@
 
 ---
 
-**Examples:**
-
----
-**Learn More:**
-
 
