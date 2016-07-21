@@ -22,6 +22,7 @@ Note: we're still working on filling all of these out, so some of the methods do
 * [Moodboards](https://github.com/bocoup/opendesignkit/wiki/Moodboards)
 * Multivariate Testing
 * [Personas](https://github.com/bocoup/opendesignkit/wiki/Personas)
+* Pomodoro
 * Principles & Patterns Workshop
 * Project Brief
 * Site maps
