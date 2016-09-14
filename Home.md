@@ -9,6 +9,5 @@ Please explore and use what you find helpful when you need it. Do you have ideas
 ## Table of Contents
 
 - [Design Brief](https://github.com/bocoup/opendesignkit/wiki/Open-Design-Kit:-Design-Brief)
-- [Method Guides](https://github.com/bocoup/opendesignkit/wiki/Method-Guides)
 - [Process Guide](https://github.com/bocoup/opendesignkit/wiki/Process-Guide)
 
