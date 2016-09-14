@@ -9,5 +9,5 @@ Please explore and use what you find helpful when you need it. Do you have ideas
 ## Table of Contents
 
 - [Design Brief](https://github.com/bocoup/opendesignkit/wiki/Open-Design-Kit:-Design-Brief)
-- [ODK Design Values]
-- [ODK Hypotheses]
+- [ODK Design Values](https://github.com/bocoup/opendesignkit/wiki/Bocoup-Design-Values-and-Principles)
+- [ODK Hypotheses](https://github.com/bocoup/opendesignkit/wiki/Bocoup-Design-Values-and-Principles)
