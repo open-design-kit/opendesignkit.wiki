@@ -4,7 +4,7 @@ Bocoup believes that great design comes from community engagement, skillshare an
 
 In addition to helping with design, we are also keenly interested in how the implementation of design happens, so there is information on that as well. 
 
-Please explore and use what you find helpful when you need it. Do you have ideas for things you think should be added? [Let us know!](https://github.com/bocoup/opendesignkit/blob/master/CONTRIBUTING.md) and you can find the site over at [opendesignkit.org](http://opendesignkit.org)
+Please explore and use what you find helpful when you need it. Do you have ideas for things you think should be added? [Let us know!](https://github.com/bocoup/opendesignkit/blob/master/CONTRIBUTING.md) You can find the site over at [opendesignkit.org](http://opendesignkit.org.)
 
 ## Table of Contents
 
