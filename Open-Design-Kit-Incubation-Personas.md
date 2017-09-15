@@ -1,6 +1,6 @@
-## Open Design Kit Personas
+## Open Design Kit Incubation Personas
 
-These were built for the Open Design kit so that we could focus on our target users.  You can read the the [interview notes here](https://github.com/bocoup/opendesignkit/issues/7).
+These were built for the Open Design kit so that we could focus on our target users. These were the personas when the project was in house at [Bocoup](https://bocoup.com). You can read the the [interview notes here](https://github.com/bocoup/opendesignkit/issues/7).
 
 - [The Designer](#designer)
 - [The Engineer](#eng)
