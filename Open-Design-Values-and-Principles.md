@@ -17,7 +17,7 @@ The tools and sites that we make are authored and consumed by individuals from a
 * Create materials for the unknown user - watch voice, tone and jargon
 
 ## Value: Improves our craft
-We care about how we make the products that we put out into the world. As lifelong learners, Bocoup Team Members are passionate about perfecting, defining and refining our process and craft. <br>
+We care about how we make the products that we put out into the world. As lifelong learners, we are passionate about perfecting, defining and refining our process and craft. <br>
 #### _Principles:_
 * Provide practical solutions whenever possible
 * Quality and care goes into every project
