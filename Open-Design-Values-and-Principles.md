@@ -1,7 +1,4 @@
-As we design projects and products at Bocoup, with and for our clients, we identify certain attributes that guide our work. They empower Bocoup and our clients to filter opportunities, make challenging design decisions and ultimately define success because they are value oriented. Values are non - negotiable and require enduring collective action. In this document we identify these core values, how we work with them and practically speaking, how might we incorporate them on a day to day basis into our workflow. 
-
-### About
-The Bocoup design team created these values and principles for our own use. Open Design Kit embodies the Bocoup Design Values.  We hope that they inspire you in your own work. 
+As we design projects and products, we identify certain attributes that guide our work. They empower us to filter opportunities, make challenging design decisions and ultimately define success because they are value oriented. Values are non - negotiable and require enduring collective action. In this document we identify these core values, how we work with them and practically speaking, how might we incorporate them on a day to day basis into our workflow. Open Design Kit embodies these values.  We hope that they inspire you in your own work. 
 
 --- 
 
