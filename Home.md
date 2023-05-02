@@ -12,3 +12,4 @@ Please explore and use what you find helpful when you need it. Do you have ideas
 - [ODK Design Values](https://github.com/bocoup/opendesignkit/wiki/Bocoup-Design-Values-and-Principles)
 - [ODK Hypotheses](https://github.com/bocoup/opendesignkit/wiki/Hypotheses)
 - [ODK Personas](https://github.com/bocoup/opendesignkit/wiki/Open-Design-Kit-Personas)
+- [Meetings]
