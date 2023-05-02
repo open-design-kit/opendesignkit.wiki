@@ -1,3 +1,9 @@
 Open Design Kit Reboot 2023
 ------------
+**What:** A convening to discuss the state of open design kit and what we would like to see it evolve into in the future.
+**When: **TBD
+**Where:** remote
+**Who: **_add your name:)_
+
+## Agenda
 _Add items that you think should be included in the agenda_
