@@ -8,5 +8,5 @@ Open Design Kit Reboot 2023
 ## Agenda
 _Add items that you think should be included in the agenda - put your name next to the suggestion_
 
-* ...
+* cross-pollinating to (and/or) from other design thinking libraries (Laura)
 * ...
